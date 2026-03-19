@@ -12,7 +12,7 @@ class BookFragment : Fragment(R.layout.fragment_book) {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        val cardLk21 = view.findViewById<View>(R.id.cardLk21)
+        val cardLk21 = view.findViewById<View>(R.id.cardMovie)
         val cardAnime = view.findViewById<View>(R.id.cardAnime)
         val cardManga = view.findViewById<View>(R.id.cardManga)
 
