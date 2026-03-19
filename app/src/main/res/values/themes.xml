@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+<!--    <style name="Theme.ArofanSecret" parent="Theme.AppCompat.DayNight.NoActionBar">-->
+    <style name="Theme.ArofanSecret" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="android:colorBackground">#00BCD4</item>
+        <item name="android:textColorPrimary">#000000</item>
+
+    </style>
+
+</resources>
